@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#080f24" />
   <title>Realm Rivals — Crown Arena</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
@@ -29,16 +30,16 @@
         <span class="level-badge">8</span>
         <div class="player-meta">
           <strong>Sir Sprout</strong>
-          <small><span class="inline-trophy">🏆</span><span id="top-trophies">1,240</span> trophies</small>
+          <small><span class="inline-trophy" data-icon="trophy"></span><span id="top-trophies">1,240</span> trophies</small>
         </div>
       </div>
 
       <nav class="main-nav" aria-label="Main navigation">
-        <button class="nav-btn selected" data-screen="home"><span>🏰</span>Home</button>
-        <button class="nav-btn" data-screen="cards"><span>🃏</span>Cards</button>
-        <button class="nav-btn" data-screen="arenas"><span>🗺️</span>Arenas</button>
-        <button class="nav-btn" data-screen="shop"><span>🛒</span>Shop</button>
-        <button class="nav-btn" data-screen="profile"><span>🏅</span>Profile</button>
+        <button class="nav-btn selected" data-screen="home"><span data-icon="home"></span>Home</button>
+        <button class="nav-btn" data-screen="cards"><span data-icon="cards"></span>Cards</button>
+        <button class="nav-btn" data-screen="arenas"><span data-icon="map"></span>Arenas</button>
+        <button class="nav-btn" data-screen="shop"><span data-icon="bag"></span>Shop</button>
+        <button class="nav-btn" data-screen="profile"><span data-icon="medal"></span>Profile</button>
       </nav>
 
       <div class="resources">
@@ -58,7 +59,7 @@
         <div class="home-grid">
           <div class="home-main">
             <div class="season-strip">
-              <span class="season-icon">⚔</span>
+              <span class="season-icon" data-icon="swords"></span>
               <div class="season-copy"><small>SEASON 12 · THE WILDWOOD</small><strong>Throne of the Ancient Oak</strong></div>
               <div class="season-progress">
                 <span>SEASON ROAD</span>
@@ -76,16 +77,16 @@
                 <h1 id="hero-arena-name">Ember Foundry</h1>
                 <p id="hero-arena-tagline">Forge your legend in rivers of fire.</p>
                 <div class="hero-trophy-row">
-                  <span class="hero-trophies">🏆 <b id="arena-trophies">1,240</b> trophies</span>
+                  <span class="hero-trophies"><span data-icon="trophy"></span> <b id="arena-trophies">1,240</b> trophies</span>
                   <span class="hero-next" id="hero-next">NEXT · 1,500 🏆</span>
                 </div>
                 <button class="battle-button" id="battle-button">
-                  <span class="battle-swords">⚔</span>
+                  <span class="battle-swords" data-icon="battleSwords"></span>
                   <span class="battle-label">BATTLE<small>1v1 · REAL-TIME</small></span>
                   <span class="battle-shine"></span>
                 </button>
               </div>
-              <button class="hero-switch" data-screen="arenas">🗺️ Arenas <span>›</span></button>
+              <button class="hero-switch" data-screen="arenas"><span data-icon="map"></span> Arenas <span>›</span></button>
               <div class="hero-progress"><i id="arena-progress-fill" style="width:48%"></i></div>
             </div>
 
@@ -98,19 +99,19 @@
                 <div class="chest-row">
                   <button class="chest chest-open" data-chest="wood" aria-label="Open wooden chest">
                     <span class="chest-glow"></span>
-                    <span class="chest-art">🧰</span>
+                    <span class="chest-art" data-art="wood"></span>
                     <b>WOODEN</b><small>Tap to open</small><i>READY</i>
                   </button>
                   <button class="chest chest-timer" data-chest="silver" aria-label="Silver chest timer">
-                    <span class="chest-art">🎁</span>
+                    <span class="chest-art" data-art="silver"></span>
                     <b>SILVER</b><small>2h 18m</small><i>⏱</i>
                   </button>
                   <button class="chest chest-locked" data-chest="locked" aria-label="Locked chest">
-                    <span class="chest-art">🔒</span>
+                    <span class="chest-art" data-art="locked"></span>
                     <b>LOCKED</b><small>Win a battle</small><i>＋</i>
                   </button>
                   <button class="chest chest-locked" data-chest="locked" aria-label="Locked chest">
-                    <span class="chest-art">🔒</span>
+                    <span class="chest-art" data-art="locked"></span>
                     <b>LOCKED</b><small>Win a battle</small><i>＋</i>
                   </button>
                 </div>
@@ -121,7 +122,7 @@
                 <h3>Play 3 battles</h3>
                 <div class="progress quest-progress"><i id="quest-fill" style="width:66%"></i></div>
                 <div class="daily-reward">
-                  <span class="reward-icon">🎁</span>
+                  <span class="reward-icon" data-icon="gift"></span>
                   <div><b>+80</b><small>gold</small></div>
                   <button class="claim-btn" id="quest-claim" disabled>CLAIM</button>
                 </div>
@@ -222,7 +223,7 @@
               <span class="limited-tag">✦ DAILY DEAL</span>
               <h2>Wildwood<br>treasure chest</h2>
               <p>A trove of gold and cards awaits the brave.</p>
-              <div class="feature-price">💰 <b>500</b> <small>gold</small></div>
+              <div class="feature-price"><span class="price-coin" data-icon="coin"></span> <b>500</b> <small>gold</small></div>
               <button class="btn btn-gold" id="buy-chest">UNLOCK CHEST <span>→</span></button>
             </div>
             <div class="feature-chest" aria-hidden="true">
@@ -240,25 +241,25 @@
           <div class="shop-title"><div><small>DAILY OFFERS</small><h2>Fresh from the grove</h2></div><span>Refreshes in <b data-shop-timer>08:42:16</b></span></div>
           <div class="offer-grid">
             <article class="offer-card panel">
-              <div class="offer-art offer-gold">✦</div>
+              <div class="offer-art offer-gold" data-art="gold"></div>
               <div class="offer-info"><b>Gold pouch</b><small>1,000 gold</small><div><span>FREE</span><button class="offer-buy" data-buy="gold">CLAIM</button></div></div>
             </article>
             <article class="offer-card panel">
-              <div class="offer-art offer-archer">🏹</div>
-              <div class="offer-info"><b>Archer × 5</b><small>Rare troop card</small><div><span>💰 150</span><button class="offer-buy" data-buy="archer">BUY</button></div></div>
+              <div class="offer-art offer-archer" data-art="archer"></div>
+              <div class="offer-info"><b>Archer × 5</b><small>Rare troop card</small><div><span><span class="price-coin" data-icon="coin"></span> 150</span><button class="offer-buy" data-buy="archer">BUY</button></div></div>
             </article>
             <article class="offer-card panel">
-              <div class="offer-art offer-gem">💎</div>
-              <div class="offer-info"><b>Gem bundle</b><small>80 gems</small><div><span>💰 400</span><button class="offer-buy" data-buy="gems">BUY</button></div></div>
+              <div class="offer-art offer-gem" data-art="gem"></div>
+              <div class="offer-info"><b>Gem bundle</b><small>80 gems</small><div><span><span class="price-coin" data-icon="coin"></span> 400</span><button class="offer-buy" data-buy="gems">BUY</button></div></div>
             </article>
           </div>
 
           <div class="shop-title"><div><small>CHEST CYCLE</small><h2>Win more. Unlock more.</h2></div></div>
           <div class="chest-cycle panel">
-            <div><span class="cycle-art">🧰</span><b>Wooden</b><small>3 cards · 120 gold</small></div>
-            <div><span class="cycle-art">🎁</span><b>Silver</b><small>8 cards · 250 gold</small></div>
-            <div><span class="cycle-art">💜</span><b>Royal</b><small>20 cards · 650 gold</small></div>
-            <div><span class="cycle-art">👑</span><b>Legendary</b><small>50 cards · 1,400 gold</small></div>
+            <div><span class="cycle-art" data-art="wood"></span><b>Wooden</b><small>3 cards · 120 gold</small></div>
+            <div><span class="cycle-art" data-art="silver"></span><b>Silver</b><small>8 cards · 250 gold</small></div>
+            <div><span class="cycle-art" data-art="royal"></span><b>Royal</b><small>20 cards · 650 gold</small></div>
+            <div><span class="cycle-art" data-art="legendary"></span><b>Legendary</b><small>50 cards · 1,400 gold</small></div>
           </div>
         </div>
       </section>
@@ -268,7 +269,7 @@
           <div class="page-title"><div><small>PLAYER PROFILE</small><h1>Your legend</h1><p>The grove remembers every battle.</p></div></div>
 
           <div class="profile-hero panel">
-            <div class="big-avatar"><span>👑</span><i class="avatar-ring"></i></div>
+            <div class="big-avatar"><span class="crest-art" data-art="crest"></span><i class="avatar-ring"></i></div>
             <div class="profile-id">
               <span class="level-pill">KING LEVEL 8</span>
               <h2>Sir Sprout</h2>
@@ -276,14 +277,14 @@
               <div class="profile-xp"><span>XP TO LEVEL 9</span><b><span id="profile-xp">2,460</span> / 3,000</b></div>
               <div class="progress"><i id="profile-xp-fill" style="width:82%"></i></div>
             </div>
-            <div class="hero-trophy"><span>🏆</span><b id="hero-trophies">1,240</b><small>TROPHIES</small></div>
+            <div class="hero-trophy"><span data-art="trophy"></span><b id="hero-trophies">1,240</b><small>TROPHIES</small></div>
           </div>
 
           <div class="profile-stats">
-            <div><span>⚔️</span><b id="matches-played">24</b><small>BATTLES</small></div>
-            <div><span>🏅</span><b id="profile-wins">16</b><small>WINS</small></div>
-            <div><span>🔥</span><b id="profile-winrate">68%</b><small>WIN RATE</small></div>
-            <div><span>👑</span><b id="profile-crowns">3</b><small>CROWNS EARNED</small></div>
+            <div><span data-icon="swords"></span><b id="matches-played">24</b><small>BATTLES</small></div>
+            <div><span data-icon="medal"></span><b id="profile-wins">16</b><small>WINS</small></div>
+            <div><span data-icon="flame"></span><b id="profile-winrate">68%</b><small>WIN RATE</small></div>
+            <div><span data-icon="crown"></span><b id="profile-crowns">3</b><small>CROWNS EARNED</small></div>
           </div>
 
           <div class="profile-grid">
@@ -300,22 +301,23 @@
       </section>
 
       <section id="battle-screen" class="screen">
+        <div class="battle-atmos" id="battle-atmos" aria-hidden="true"></div>
         <div class="battle-shell">
           <div class="battle-hud">
             <button class="back-button" id="leave-battle">‹ <span>Leave</span></button>
             <div class="opponent">
               <div class="op-avatar" id="opponent-avatar">🦊</div>
               <div class="op-meta"><small>OPPONENT · <span id="battle-arena-label">ARENA 4</span></small><b id="opponent-name">Foxglove</b></div>
-              <span class="op-trophies">🏆 <span id="opponent-trophies">1,286</span></span>
+              <span class="op-trophies"><span class="inline-trophy" data-icon="trophy"></span> <span id="opponent-trophies">1,286</span></span>
             </div>
             <div class="battle-timer">
               <b id="timer-display">03:00</b>
               <small id="timer-label">BATTLE TIME</small>
             </div>
             <div class="match-score" aria-label="Crown score">
-              <span class="score-side blue"><i>👑</i><b id="blue-score">0</b></span>
+              <span class="score-side blue"><span class="score-crown" data-icon="crown"></span><b id="blue-score">0</b></span>
               <span class="score-sep">:</span>
-              <span class="score-side red"><b id="red-score">0</b><i>👑</i></span>
+              <span class="score-side red"><b id="red-score">0</b><span class="score-crown" data-icon="crown"></span></span>
             </div>
             <button class="sound-button" id="sound-toggle" aria-label="Toggle sound">♫</button>
           </div>
@@ -325,6 +327,15 @@
             <div class="arena-hint" id="arena-hint">SELECT A CARD, THEN TAP YOUR SIDE TO DEPLOY</div>
             <div class="countdown" id="countdown"><span>3</span></div>
             <div class="battle-banner" id="battle-banner"><span id="battle-banner-text">Ember Foundry</span></div>
+          </div>
+
+          <div class="battle-brief" aria-hidden="true">
+            <div class="brief-sigil" id="battle-brief-sigil"></div>
+            <div class="brief-copy">
+              <small id="battle-brief-arena">THE EMBER FOUNDRY</small>
+              <b>Destroy the King Tower</b>
+              <p>Protect your towers, support your troops, and claim the crown.</p>
+            </div>
           </div>
 
           <div class="battle-controls">
@@ -345,11 +356,11 @@
     </main>
 
     <nav class="bottom-nav" aria-label="Mobile navigation">
-      <button class="selected" data-screen="home"><span>🏰</span>Home</button>
-      <button data-screen="cards"><span>🃏</span>Cards</button>
-      <button data-screen="arenas"><span>🗺️</span>Arenas</button>
-      <button data-screen="shop"><span>🛒</span>Shop</button>
-      <button data-screen="profile"><span>🏅</span>Profile</button>
+      <button class="selected" data-screen="home"><span data-icon="home"></span>Home</button>
+      <button data-screen="cards"><span data-icon="cards"></span>Cards</button>
+      <button data-screen="arenas"><span data-icon="map"></span>Arenas</button>
+      <button data-screen="shop"><span data-icon="bag"></span>Shop</button>
+      <button data-screen="profile"><span data-icon="medal"></span>Profile</button>
     </nav>
 
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
